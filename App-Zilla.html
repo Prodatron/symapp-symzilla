@@ -4,18 +4,52 @@
 <br>
 <b>INTRODUCTION TO SymZilla</b><br>
 <br>
-SymZilla is a simple web- browser that supports DOX files. DOX files are compiled documents that can contain text and images. SymZilla is still in beta and networks support / pure HTML are not supported at this time.<br>
+SymZilla is a browser for DOX documents. DOX documents are compiled documents, which can contain formatted text, graphics, links and forms.<br>
+<br>
+SymZilla opens local DOX files and web pages. For web pages you need the GB-proxy, a program which runs on a PC in your network. It loads the page from the internet and sends it as a DOX document to SymZilla.<br>
 <br>
 
 <h2>1100-Feature overview</h2>
 <br>
 <b>FEATURES</b><br>
 <br>
-You can open DOX files only at the moment. This is still a preview of SymZilla.<br>
+- opens local DOX files<br>
+- opens HTTP and HTTPS addresses with the GB-proxy<br>
+- follows links and sends forms with text fields and buttons<br>
+- requests graphics with 2, 4 or 16 colours, depending on the current screen mode<br>
+- bookmarks, history, home page<br>
 <br>
-<h2>2000-Using SymZilla</h2>
+
+<h1>2000-Using SymZilla</h1>
 <br>
-<b>Using SymZilla as a DOX brower</b><br>
-As SymZilla is not Released we cannot offer any HELP file currently.<br>
+<b>LOCAL DOX FILES</b><br>
 <br>
-<b>Please CHECK http://WWW.SYMBOS.ORG for updates!</b><br>
+Choose <i>Open File</i> in the File menu or type the path of the file (like C:\TEST1.DOX) into the address line. You don't need a network connection for local files.<br>
+<br>
+
+<h2>2100-Web pages</h2>
+<br>
+<b>WEB PAGES WITH THE GB-PROXY</b><br>
+<br>
+1. Start the GB-proxy on your PC. You can find it at https://github.com/salvogendut/GB-proxy<br>
+2. Start the SymbOS network daemon.<br>
+3. Choose <i>Options</i> in the Edit menu of SymZilla and enter the name or the IP address of your PC together with the port of the GB-proxy, like 192.168.1.20:5001. If you leave out the port, SymZilla uses 5001.<br>
+4. Type an address into the address line, which starts with http:// or https://<br>
+<br>
+Secure connections (HTTPS) are handled by the GB-proxy. The connection between SymZilla and the GB-proxy isn't encrypted.<br>
+<br>
+
+<h2>2200-Stop loading</h2>
+<br>
+<b>STOP LOADING</b><br>
+<br>
+Click the stop button or choose <i>Stop</i> in the Navigation menu to stop loading a web page. If you click a link or a bookmark while SymZilla is still loading, it stops and opens the new address.<br>
+<br>
+
+<h2>2300-Forms</h2>
+<br>
+<b>FORMS</b><br>
+<br>
+SymZilla supports forms with text fields and buttons, like search fields. Forms which send their data with the POST method aren't supported.<br>
+<br>
+<b>Please check http://www.symbos.org for updates!</b><br>
